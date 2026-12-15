@@ -1,0 +1,14 @@
+title: LuchitoAngels
+email: luisarocutiparamos@gmail.com
+description: >-
+  Sitio web personal y portafolio de proyectos de Luis Arocutipa,
+  desarrollado con Jekyll y alojado en GitHub Pages.
+baseurl: ""
+url: "https://luissietesito7.github.io"
+github_username: luissietesito7
+
+theme: minima
+plugins:
+  - jekyll-feed
+
+  
